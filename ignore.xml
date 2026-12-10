@@ -5088,14 +5088,6 @@ Here are SVG files that I printed for the G4G gift exchange that you can print, 
     &lt;/td&gt;
   &lt;/tr&gt;
   &lt;tr&gt;
-    &lt;td&gt;Boston Review (Arts in Society)&lt;/td&gt;
-    &lt;td&gt;
-      &lt;a href=&quot;https://www.bostonreview.net/topics/arts-in-society/feed/&quot;&gt;
-        https://www.bostonreview.net/topics/arts-in-society/feed/
-      &lt;/a&gt;
-    &lt;/td&gt;
-  &lt;/tr&gt;
-  &lt;tr&gt;
     &lt;td&gt;Cabinet Magazine&lt;/td&gt;
     &lt;td&gt;
       &lt;a href=&quot;https://www.cabinetmagazine.org/rss/rss.xml&quot;&gt;
@@ -5548,19 +5540,22 @@ Here are SVG files that I printed for the G4G gift exchange that you can print, 
     &lt;a href=&quot;https://www.nationalgeographic.com/&quot;&gt;National Geographic&lt;/a&gt;
   &lt;/li&gt;
   &lt;li&gt;
-    &lt;a href=&quot;https://lamaterial.com/stories&quot;&gt;L.A. Material
-    &lt;/a&gt;
+    &lt;a href=&quot;https://lamaterial.com/stories&quot;&gt;L.A. Material&lt;/a&gt;
   &lt;/li&gt;
   &lt;li&gt;
-    &lt;a href=&quot;https://www.bookforum.com/&quot;&gt;Bookforum
-    &lt;/a&gt;
+    &lt;a href=&quot;https://www.bookforum.com/&quot;&gt;Bookforum&lt;/a&gt;
   &lt;/li&gt;
   &lt;li&gt;
-    &lt;a href=&quot;https://bombmagazine.org/&quot;&gt;BOMB Magazine
-    &lt;/a&gt;
+    &lt;a href=&quot;https://bombmagazine.org/&quot;&gt;BOMB Magazine&lt;/a&gt;
   &lt;/li&gt;
   &lt;li&gt;
     &lt;a href=&quot;https://www.altaonline.com/&quot;&gt;Alta Journal&lt;/a&gt;
+  &lt;/li&gt;
+  &lt;li&gt;
+    &lt;a href=&quot;https://www.thesunmagazine.org/&quot;&gt;The Sun&lt;/a&gt;
+  &lt;/li&gt;
+  &lt;li&gt;
+    &lt;a href=&quot;https://www.bostonreview.net/&quot;&gt;Boston Review&lt;/a&gt;
   &lt;/li&gt;
 &lt;/ul&gt;
 
